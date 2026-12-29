@@ -1,6 +1,6 @@
 prix = float(input("prix au comteur : "))
 
-heure = float(input("Heure : "))
+heure = int(input("Heure : "))
 
 
 if prix < 0 or heure < 0 or heure > 23:
