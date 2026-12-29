@@ -9,6 +9,6 @@ if prix < 0 or heure < 0 or heure > 23:
 elif heure >= 20 or heure < 6:
     total = prix * 1.5
 
-    print(f'a payer : {total: .2f} DH')
+    print(f'a payer : {total: .2f} DH')  # f_string
 else:
-    print(f'a payer : {prix: .2f} DH')
+    print(f'a payer : {prix: .2f} DH')  #
